@@ -100,15 +100,15 @@ export default function ChatLayout({ username, userId }: { username: string; use
   return (
     <div className="flex h-[calc(100vh-64px)] bg-[#F7F8FC] overflow-hidden">
       <aside
-  className={`
-    ${mobileView === "list" ? "flex" : "hidden"} md:flex
-    relative w-full shrink-0 h-full flex-col
-    bg-gradient-to-b from-[#3F51B5] to-[#2E3B8F]
-    border-r border-white/10 shadow-xl
-    transition-[width] duration-200 ease-in-out
-    ${collapsed ? "md:w-[84px]" : "md:w-[340px] lg:w-[380px]"}
-  `}
->
+        className={`
+          ${mobileView === "list" ? "flex" : "hidden"} md:flex
+          relative w-full shrink-0 h-full flex-col
+          bg-gradient-to-b from-[#3F51B5] to-[#2E3B8F]
+          border-r border-white/10 shadow-xl
+          transition-[width] duration-200 ease-in-out
+          ${collapsed ? "md:w-[84px]" : "md:w-[340px] lg:w-[380px]"}
+        `}
+      >
         {/* Collapse toggle — desktop only */}
         <button
           onClick={() => setCollapsed((c) => !c)}

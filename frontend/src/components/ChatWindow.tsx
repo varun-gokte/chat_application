@@ -242,7 +242,7 @@ export default function ChatWindow(props: {
 
         {messages.length === 0 && !loadingMore && (
           <div className="h-full flex items-center justify-center text-sm text-gray-400 py-10">
-            No messages yet — say hello 👋
+            No messages yet
           </div>
         )}
 

@@ -73,7 +73,6 @@ export default function PanelHeader(props: {
     const res = await createChat(selectedUser?._id);
     setLoading(false);
     if (res.data.chatId) props.setCurrentChat(res.data.chat);
-    console.log("res", res);
     if (res.status == 400) setError("A conversation with this user already exists.");
     else if (res.status == 500) setError("Something went wrong. Please try again later.");
     else {

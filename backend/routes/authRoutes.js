@@ -29,6 +29,7 @@ router.post("/signup",async(req,res)=>{
 
 router.post("/login",async(req,res)=>{
   try{
+    console.log("RECIEVED DATA")
     const {username, password} = req.body;
     
     const user = await User.findOne({username});

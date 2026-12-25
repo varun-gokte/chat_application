@@ -14,13 +14,13 @@ const app = express();
 const port = 3000;
 
 app.use (cors({
-  origin: process.env.FRONTEND_URL
+  origin: "*"// process.env.FRONTEND_URL
 }))
 app.use(express.json());
 
 await connectDB();
 
-app.get("/health", (req, res) => {
+app.post("/health", (req, res) => {
   res.status(200).json({ status: "ok" });
 });
 
@@ -36,4 +36,4 @@ const server = http.createServer(app);
 
 initSocket(server);
 
-server.listen(port,()=>console.log("Server is running"))
+server.listen(port,'0.0.0.0',()=>console.log("Server is running"))
